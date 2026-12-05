@@ -6,7 +6,7 @@ https://bonsai0t.github.io/bonzy-almanac-static/. The site builds every image ad
 **These images are not covered by the site's MIT license.** They come from Project Zomboid, © The Indie Stone,
 and are used under The Indie Stone's terms for fan content: https://projectzomboid.com/blog/support/terms-conditions/
 
-<!-- The Indie Stone's credit sentence goes here, copied exactly from the terms page above. -->
+Thanks to The Indie Stone for creating Project Zomboid (https://projectzomboid.com/), which made this possible. This is an unofficial fan production for non-commercial purposes made under the [Indie Stone Terms](https://projectzomboid.com/blog/support/terms-conditions/)
 
 ## Layout
 
